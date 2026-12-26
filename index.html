@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swarangi Kothawade, website design</title>
+<meta name="description" content="Swarangi Kothawade designs and builds animated and 3D websites for brands, and online invitations for weddings, birthdays and anniversaries, from Pune.">
+<meta name="theme-color" content="#efd0b5">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ff9c4c'/%3E%3Cpath d='M21 9c-3-3-10-2-10 2.5 0 5 10 4 10 9.5 0 5-8 5-11 1.5' fill='none' stroke='%2320182a' stroke-width='1.8'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="wall" aria-hidden="true"></canvas>
+
+<header class="top">
+  <a href="#top">Swarangi Kothawade</a>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#services">Services</a><a href="#invites">Invitations</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <h1>Websites people linger on</h1>
+    <div class="time"><label for="t1">Move the sun</label><output for="t1"></output><input type="range" id="t1" min="6" max="24" step="0.05"></div>
+    <form id="maker">
+      <label for="brand">Put your name on the wall</label>
+      <div><input id="brand" maxlength="18" autocomplete="off" spellcheck="false" placeholder="Your brand"><button type="button" id="photo">Save image</button></div>
+    </form>
+  </section>
+
+  <div class="page">
+    <section class="lead"><p>I design and build websites with light, depth and movement, for brands that want people to stay a little longer. I make invitations the same way, for the days you want people to remember.</p></section>
+
+    <section class="work" id="work">
+      <div class="stage"><canvas id="shelf" role="img" aria-label="A shelf in 3D with a record, a perfume bottle, a lamp, a ring and a cocktail"></canvas>
+        <div class="time"><label for="t2">Time</label><output for="t2"></output><input type="range" id="t2" min="6" max="24" step="0.05"></div></div>
+      <div class="bar">
+        <div class="picks" role="group" aria-label="Things on the shelf">
+          <button type="button" data-id="record">Record</button><button type="button" data-id="fragrance">Perfume</button><button type="button" data-id="lamp">Lamp</button><button type="button" data-id="ring">Ring</button><button type="button" data-id="drink">Drink</button>
+        </div>
+        <p id="about-pick" aria-live="polite"></p>
+        <button type="button" id="act" hidden></button>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <h2>How much light do you need?</h2>
+      <div class="windows">
+        <article><i class="w1" aria-hidden="true"><b></b></i><h3>One window</h3><p>A single page that says who you are, shows what you sell and makes it easy to order, book or visit.</p></article>
+        <article><i class="w2" aria-hidden="true"><b></b><b></b><b></b><b></b></i><h3>A full room</h3><p>Several pages with your photography, your story and motion that guides people through it.</p></article>
+        <article><i class="w3" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></i><h3>The whole house</h3><p>An interactive 3D site, where people can pick up your products, turn them and look closer.</p></article>
+      </div>
+    </section>
+
+    <section class="invites" id="invites">
+      <div class="ask">
+        <h2>Invitations for the big days</h2>
+        <p>A birthday, a wedding, an anniversary. I make it a page you can send as one link, with the date, the place and your photos in it. Pick an occasion and add your names.</p>
+        <div class="kinds" role="group" aria-label="Occasion"></div>
+        <label for="names">Whose day is it?</label>
+        <input id="names" maxlength="26" autocomplete="off" spellcheck="false" placeholder="Add the names">
+        <a class="want" id="want">Ask me for this one</a>
+      </div>
+      <button type="button" class="env" aria-label="Open or close the envelope" aria-expanded="false">
+        <span class="back"></span><span class="flap"></span>
+        <span class="card"><svg viewBox="0 0 160 100" aria-hidden="true"></svg><span class="t"></span><span class="n"></span><span class="e"></span></span>
+        <span class="pocket"></span>
+      </button>
+    </section>
+
+    <section class="process">
+      <h2>What happens after you write</h2>
+      <ol>
+        <li><h3>We talk</h3><p>You tell me about the brand or the occasion, who it’s for and what the page has to do.</p></li>
+        <li><h3>You get a plan</h3><p>Pages, price and dates in writing before any work begins.</p></li>
+        <li><h3>You see it early</h3><p>I share a private link, so you can live with it and ask for changes.</p></li>
+        <li><h3>It goes live</h3><p>On your own web address, and I show you how to look after it.</p></li>
+      </ol>
+    </section>
+
+    <section class="about">
+      <p>I’m Swarangi Kothawade, a developer in Pune, finishing my B.Tech in Computer Science (AI and Data Science).</p>
+    </section>
+  </div>
+
+  <section class="contact" id="contact">
+    <h2>Tell me about your brand, or your big day</h2>
+    <a class="mail" id="mail"></a>
+    <button type="button" id="copy">Copy email</button>
+  </section>
+</main>
+<script type="module" src="main.js"></script>
+</body>
+</html>
