@@ -19,6 +19,18 @@ I design and build animated and 3D websites for brands, and online invitations f
 | **The shelf at night** | **Invitations** |
 | ![The shelf at night, lit by the lamp](images/shelf-night.jpg) | ![A green wedding invitation coming out of its envelope](images/invitations.jpg) |
 
+## Demo: Kor, a café you can walk into
+
+Kor is a café I made up, to show what a site for a restaurant can do. You fly in from the globe to a street in Pimpri-Chinchwad, step through the door, and watch the drinks, burgers and pizzas come together.
+
+### [Visit Kor →](https://swarangik-21.github.io/studio/kor-cafe/)
+
+[![The Kor home page: a sunlit café with a tiled counter and the words Coffee, burgers and pizza in Shahunagar](images/kor-cafe.webp)](https://swarangik-21.github.io/studio/kor-cafe/)
+
+<a href="https://swarangik-21.github.io/studio/kor-cafe/"><img src="images/kor-burger.webp" width="260" alt="The tandoori paneer burger on a phone screen"></a>
+
+The café, burger and paneer pizza pictures are AI-generated. The margherita and chicken pizza photos are by Giona Mason and Anhelina Vasylyk on Pexels. Map data is from OpenStreetMap contributors, Natural Earth and DataMeet.
+
 ## What I make
 
 - **Websites:** a single page, a full site, or an interactive 3D site where people can pick up your products.
@@ -32,9 +44,9 @@ I design and build animated and 3D websites for brands, and online invitations f
 
 ## Built with
 
-Three.js, GLSL shaders, and plain HTML, CSS and JavaScript, bundled with esbuild. The 3D objects are modelled in code, and the window light and letter shadows are calculated live in the browser.
+Three.js, GLSL shaders, and plain HTML, CSS and JavaScript, bundled with esbuild. The 3D objects on the studio page are modelled in code, and the window light and letter shadows are calculated live in the browser.
 
-This repository holds the finished site, served with GitHub Pages.
+This repository holds the finished studio site, with the café demo in `kor-cafe`, served with GitHub Pages.
 
 ## Contact
 
