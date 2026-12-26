@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kor, a café in Shahunagar</title>
+<meta name="description" content="Iced drinks, burgers and pizza in Shahunagar, Pimpri-Chinchwad. A demo café website by Swarangi Kothawade.">
+<meta name="theme-color" content="#0b0710">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+<div class="load" role="status"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M62 8A44 44 0 1 0 62 92 52 52 0 0 1 62 8Z" pathLength="1"/></svg><span class="sr">Opening the café</span></div>
+
+<header class="top">
+  <a class="brand" href="#hero" aria-label="Kor, home"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M62 8A44 44 0 1 0 62 92 52 52 0 0 1 62 8Z"/></svg>Kor</a>
+  <nav aria-label="Main"><a href="#drinks" data-go="drinks">Drinks</a><a href="#burgers" data-go="burgers">Burgers</a><a href="#pizza" data-go="pizza">Pizza</a><a href="#visit">Visit</a></nav>
+  <a class="btn small" href="#book">Book a table</a>
+</header>
+
+<main>
+<section class="hero" id="hero">
+  <canvas id="earth" aria-hidden="true"></canvas><canvas id="place" aria-hidden="true"></canvas>
+  <div class="journey" aria-hidden="true"><p class="where"></p><ol class="trail"></ol></div>
+  <button class="skip" type="button">Skip to the café</button>
+  <div class="welcome">
+    <h1>Coffee, burgers and pizza in Shahunagar</h1>
+    <p>Kor is Marathi for the crescent of the moon, and for the edge of a warm bhakri.</p>
+    <div class="row"><a class="btn" href="#drinks" data-go="drinks">See the drinks</a><button class="link replay" type="button">Fly in again</button></div>
+  </div>
+</section>
+
+<section class="menu" id="menu" aria-label="Menu">
+  <div class="stick">
+    <div class="bg"></div><div class="bg"></div>
+    <div class="word" aria-hidden="true"></div>
+    <canvas id="food" aria-hidden="true"></canvas>
+    <div class="info" aria-live="polite"><h2 class="name"></h2><p class="text"></p><p class="price"></p></div>
+    <ol class="steps" aria-label="How it is made"></ol>
+    <div class="pick"><button class="arrow" data-step="-1" type="button" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 4 7 12l8 8"/></svg></button><div class="names"></div><button class="arrow" data-step="1" type="button" aria-label="Next"><svg viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg></button></div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="map"><canvas id="streets" role="img" aria-label="Street map of Shahunagar with Kor marked beside Shahunagar Road"></canvas><span class="pin"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M62 8A44 44 0 1 0 62 92 52 52 0 0 1 62 8Z"/></svg>Kor</span></div>
+  <div class="details">
+    <h2>Find us on Shahunagar Road</h2>
+    <dl>
+      <div><dt>Address</dt><dd>12 Crescent Corner, Shahunagar Road,<br>Chinchwad, Pune 411019</dd></div>
+      <div><dt>Open</dt><dd>Every day, 11 am to 1 am</dd></div>
+      <div><dt>Phone</dt><dd>00000 12345</dd></div>
+      <div><dt>Email</dt><dd>hello@kor-cafe.example</dd></div>
+    </dl>
+    <form id="book">
+      <h3>Book a table</h3>
+      <fieldset><legend>How many of you?</legend><div class="chips" data-name="guests"></div></fieldset>
+      <fieldset><legend>Which day?</legend><div class="chips" data-name="day"></div></fieldset>
+      <fieldset><legend>What time?</legend><div class="chips" data-name="time"></div></fieldset>
+      <button class="btn" type="submit">Book this table</button>
+      <p class="done" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p class="foot-word" aria-hidden="true">Kor</p>
+  <div><p>Kor is an invented café. This demo website was designed and built by <a href="https://swarangik-21.github.io/studio/">Swarangi Kothawade</a>.</p>
+  <p class="credit">Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, Natural Earth and <a href="https://github.com/datameet/Municipal_Spatial_Data">DataMeet</a> (<a href="https://creativecommons.org/licenses/by-sa/2.5/in/">CC BY-SA 2.5 IN</a>). Margherita and chicken pizza photos by Giona Mason and Anhelina Vasylyk on Pexels.</p></div>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
