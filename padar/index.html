@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Padar, a saree shop in Pune</title>
+<meta name="description" content="Open the curtains and choose from bridal, kath padar, silk, designer and party wear sarees. A demo saree shop website by Swarangi Kothawade.">
+<meta name="theme-color" content="#4a0720">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mark" viewBox="0 0 200 224">
+  <path pathLength="1" d="M128 14C118 42 162 68 164 116C166 158 134 186 98 186C60 186 34 158 36 122C38 80 84 70 128 14Z"/>
+  <path pathLength="1" d="M117 56C112 76 145 90 147 120C148 148 126 169 99 169C71 169 52 148 53 124C55 97 92 88 117 56Z"/>
+  <path pathLength="1" d="M113 76C104 98 74 104 69 136"/><path pathLength="1" d="M117 80C111 106 88 116 84 151"/><path pathLength="1" d="M121 85C119 112 104 126 101 157"/><path pathLength="1" d="M126 91C128 114 121 132 119 152"/><path pathLength="1" d="M132 99C137 114 136 128 133 139"/>
+  <path pathLength="1" d="M66 183V206M82 190V214M98 192V218M114 190V214M130 183V206"/>
+</symbol></svg>
+
+<div id="intro" class="on"><canvas aria-hidden="true"></canvas><div id="logo"><svg aria-hidden="true"><use href="#mark"/></svg><p aria-label="Padar"><span>P</span><span>a</span><span>d</span><span>a</span><span>r</span></p></div><button type="button" id="skip">Skip</button></div>
+
+<header class="top">
+  <nav class="l" aria-label="Main"><a href="#top" class="hm">Sarees</a><a href="#weave" class="hm">The weave</a><a href="#top" class="tp">All sarees</a></nav>
+  <a class="brand" href="#top"><svg aria-hidden="true"><use href="#mark"/></svg><h1>Padar</h1></a>
+  <nav class="r" aria-label="More"><a href="#wedding" class="hm">Weddings</a><a href="#form">Ask us</a></nav>
+</header>
+<main id="top">
+  <section id="deck" aria-label="Choose a saree">
+    <div class="tell" aria-live="polite">
+      <p id="kind"></p>
+      <h2 id="name"></h2>
+      <p id="text"></p>
+      <p id="price"></p>
+      <div class="also"><p id="l0">Ask for it in</p><div id="also" role="group" aria-labelledby="l0"></div></div>
+      <a class="btn" id="ask-this" href="#form">Ask about this saree</a>
+    </div>
+    <div id="panel" role="img"><canvas></canvas></div>
+    <button type="button" id="closer" aria-pressed="false">Look closer</button>
+    <div class="pick" role="group" aria-label="Sarees of this type"></div>
+  </section>
+
+  <section class="types" aria-label="Types of saree"><h2>More from the shop</h2><div class="rack"></div></section>
+
+  <section class="loom home" id="weave">
+    <div class="hold">
+      <canvas id="cloth" aria-hidden="true"></canvas>
+      <div class="caps">
+        <p>Come closer. Nobody at the counter will mind.</p>
+        <p>The border, where one colour meets the next.</p>
+        <p>Gold, laid through the crimson.</p>
+        <p>And under all of it, one thread over, one thread under.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wedding home" id="wedding">
+    <img src="img/pair.webp" width="1500" height="2200" loading="lazy" alt="Two women in front of a green door, one in an orange and gold saree, the other in crimson with a gold pallu">
+    <div>
+      <h2>Bring the whole family</h2>
+      <p>Tell us the date and everyone’s favourite colours. We’ll lay the sarees out side by side, so they look right together in the photographs.</p>
+      <a class="btn" id="ask-wedding" href="#form">Ask about a wedding</a>
+    </div>
+  </section>
+
+  <section class="ask" id="ask">
+    <div class="shelf"><img src="img/folded.webp" width="2000" height="1150" loading="lazy" alt="A stack of folded sarees in purple, gold and marigold"></div>
+    <div class="form" id="form">
+      <h2>Ask us on WhatsApp</h2>
+      <p class="lab" id="l1">Which saree?</p><div id="which" role="group" aria-labelledby="l1"></div>
+      <p class="lab" id="l2">What would you like to know?</p><div id="asks" role="group" aria-labelledby="l2"></div>
+    </div>
+    <div class="chat">
+      <div class="bubble"><img id="msg-img" width="160" height="160" alt=""><p id="msg" aria-live="polite"></p></div>
+      <button type="button" class="btn" id="send">Send on WhatsApp</button>
+      <p id="sent" role="status"></p>
+    </div>
+    <dl><div><dt>Shop</dt><dd>5 Zari Lane, Pune 411000</dd></div><div><dt>Open</dt><dd>11 am to 8.30 pm, closed on Mondays</dd></div><div><dt>Phone</dt><dd>00000 54321</dd></div><div><dt>Email</dt><dd>hello@padar.example</dd></div></dl>
+  </section>
+</main>
+<footer>
+  <p>Padar is an invented shop. The sarees, types, colours and prices are examples. This demo website was designed and built by <a href="https://swarangik-21.github.io/studio/">Swarangi Kothawade</a>. <button type="button" id="again">Close the curtains and start again</button></p>
+  <p>Photos from Pexels by Sharath G., Atul Choudhary, Abhishek Kumar, Manish Jangid, Bhoopal M, Aman Bakshi, T K Dhamu, Anil Sharma, Rezoana Amin Rayna, Guru Praveen, Upender Photography, Sagar Tiwari, Akshay Patil, Sourov Sarker, Ceng Ismail, Rajesh Kumar Verma, Kanishka Raval, Uday Ahir, Monojit Dutta, Aman Ajimal and Umair Ali. The people in them have no connection with this website.</p>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
