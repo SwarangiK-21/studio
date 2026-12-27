@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aarsa, a salon in Pune</title>
+<meta name="description" content="Hair, bridal makeup, facials, waxing, nails, mehndi and spa, with every rate listed. A demo salon website by Swarangi Kothawade.">
+<meta name="theme-color" content="#12302a">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#top">Aarsa <span lang="mr">आरसा</span></a>
+  <nav aria-label="Main"><a href="#rates">Rates</a><a href="#hair">Hair</a><a href="#nails">Nails</a><a href="#face">Facials</a><a href="#mehndi">Mehndi</a><a href="#spa">Spa</a><a href="#bridal">Weddings</a></nav>
+  <a class="btn red" data-go="call">Call <span data-say="phone"></span></a>
+</header>
+<main id="top">
+  <section class="hero" id="mirror">
+    <canvas aria-hidden="true"></canvas>
+    <p class="name" aria-hidden="true">Aarsa</p>
+    <div class="hello">
+      <h1>The mirror is all yours</h1>
+      <p>Hair, bridal makeup, facials, waxing, nails, mehndi and spa, in Pune.</p>
+      <p class="acts"><a class="btn red" href="#rates">See the rates</a><a class="btn line" href="#book">Book a time</a></p>
+    </div>
+    <button type="button" id="skip">Skip</button>
+    <button type="button" id="steam" class="btn line">Steam up the mirror</button>
+  </section>
+
+  <section class="rates" id="rates">
+    <h2>What would you like done?</h2>
+    <div class="kinds" role="tablist" aria-label="Services" aria-orientation="vertical"></div>
+    <div class="oval"><canvas aria-hidden="true"></canvas></div>
+    <div class="list" role="tabpanel" id="list" tabindex="0"><p id="note"></p><ul id="rows"></ul></div>
+  </section>
+
+  <section class="studio hair" id="hair">
+    <div class="frame"><div id="h-photo" tabindex="0" role="group" aria-label="Hairstyle photos. Swipe, or use the left and right arrow keys."></div>
+      <button type="button" id="h-prev" aria-label="Previous hairstyle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="h-next" aria-label="Next hairstyle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    <div class="desk">
+      <h2>Swipe to change her hair</h2>
+      <div class="facts" aria-live="polite"><p id="h-kind"></p><h3 id="h-name"></h3><p class="cost"><b id="h-price"></b> <span id="h-min"></span></p><p id="h-text"></p></div>
+      <button type="button" class="btn red" id="h-take">Add this hairstyle</button>
+      <div id="h-row" role="group" aria-label="All hairstyles"></div>
+    </div>
+  </section>
+
+  <section class="studio nails" id="nails">
+    <div class="stage">
+      <h2>Design your nails</h2>
+      <canvas tabindex="0" role="application" aria-label="Five large nails in 3D. Drag or use the arrow keys to turn them."></canvas>
+      <p class="hint">Drag to turn. Tap a nail to change it.</p>
+      <div id="n-who" class="pills" role="group" aria-label="Which nail to change"></div>
+    </div>
+    <div class="desk">
+      <div class="tabs" role="tablist" aria-label="What to change"></div>
+      <div id="n-set" role="tabpanel" data-t="Sets"></div>
+      <div id="n-art" role="tabpanel" data-t="Nail art" hidden></div>
+      <div id="n-col" role="tabpanel" data-t="Colour" hidden></div>
+      <div id="n-shape" role="tabpanel" data-t="Shape" hidden></div>
+      <div id="n-fin" role="tabpanel" data-t="Finish" hidden></div>
+      <div class="end"><p id="n-sum" aria-live="polite"></p><button type="button" class="btn red" id="n-take">Add this set</button></div>
+    </div>
+  </section>
+
+  <section class="studio face" id="face">
+    <div class="stage"><canvas aria-label="A stone slab. Spread the face mask on it with your finger or mouse." role="img"></canvas><button type="button" class="btn cream" id="f-wipe">Wipe it clean</button></div>
+    <div class="desk">
+      <h2>How’s your skin today?</h2>
+      <div class="chips" id="f-skin" role="group" aria-label="Your skin"></div>
+      <p id="f-why" aria-live="polite"></p>
+      <h3 id="l-mask">Spread one on the stone</h3><div class="pots" id="f-mask" role="group" aria-labelledby="l-mask"></div>
+      <div class="end"><p id="f-sum" aria-live="polite"></p><button type="button" class="btn red" id="f-take">Add this facial</button></div>
+    </div>
+  </section>
+
+  <section class="wax" id="wax">
+    <div class="head"><h2>Pull a strip to see the price</h2><button type="button" class="btn line" id="w-back" hidden>Put them back</button></div>
+    <div id="strips"></div>
+  </section>
+
+  <section class="mehndi" id="mehndi">
+    <div class="types"><h2>Mehndi</h2><ul id="m-list"></ul></div>
+    <img src="img/mehndi-hands.webp" width="1600" height="1067" loading="lazy" alt="Two hands with dark red mehndi, traced in gold">
+  </section>
+
+  <section class="studio spa" id="spa">
+    <div class="stage"><canvas aria-label="Warm oil with floating flowers and lamps. Touch it to make ripples." role="img"></canvas></div>
+    <div class="desk">
+      <h2>Put your hand in</h2>
+      <h3 id="l-oil">Oil</h3><div class="chips" id="s-oil" role="group" aria-labelledby="l-oil"></div>
+      <h3 id="l-area">Massage</h3><div class="chips" id="s-area" role="group" aria-labelledby="l-area"></div>
+      <h3 id="l-press">Pressure</h3><div class="chips" id="s-press" role="group" aria-labelledby="l-press"></div>
+      <div class="end"><p id="s-sum" aria-live="polite"></p><button type="button" class="btn cream" id="s-take">Add this massage</button></div>
+    </div>
+  </section>
+
+  <section class="bridal" id="bridal">
+    <div class="dawn"><img src="img/bride.webp" width="1500" height="2250" loading="lazy" alt="A bride in a maroon lehenga with gold jewellery"></div>
+    <div class="morning">
+      <h2>The morning of the wedding</h2>
+      <p id="b-time" aria-hidden="true">5.00 am</p>
+      <input type="range" id="b-range" min="0" max="225" step="1" value="0" aria-label="Time of the morning">
+      <ol><li data-m="0"><b>5.00</b> We arrive and set up in one room.</li><li data-m="30"><b>5.30</b> Skin prep, while your mother has her hair done.</li><li data-m="75"><b>6.15</b> Your makeup, as we settled it at the trial.</li><li data-m="150"><b>7.30</b> Hair, with the flowers you chose.</li><li data-m="195"><b>8.15</b> Draping and jewellery.</li><li data-m="225"><b>8.45</b> You look in the mirror.</li></ol>
+      <button type="button" class="btn cream" id="plan">Add a bridal trial</button>
+    </div>
+  </section>
+
+  <section class="book" id="book">
+    <div class="form">
+      <h2>Book a time</h2>
+      <h3>Your list</h3><ul id="mine"></ul>
+      <h3 id="l-day">Day</h3><div id="days" class="chips" role="group" aria-labelledby="l-day"></div>
+      <h3 id="l-slot">Time</h3><div id="slots" class="chips" role="group" aria-labelledby="l-slot"></div>
+      <label for="who">Your name</label><input id="who" autocomplete="given-name" maxlength="40">
+    </div>
+    <div class="send">
+      <p id="msg" aria-live="polite"></p>
+      <a class="btn red" data-go="whatsapp">Send on WhatsApp</a>
+      <div class="more"><a class="btn line" data-go="sms">Text message</a><a class="btn line" data-go="email">Email</a><a class="btn line" data-go="call">Call</a></div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <a class="huge" data-go="call" data-say="phone"></a>
+    <dl><div><dt>Email</dt><dd><a data-go="email" data-say="email"></a></dd></div><div><dt>WhatsApp</dt><dd><a data-go="whatsapp">Start a chat</a></dd></div><div><dt>Salon</dt><dd>2 Mirror Lane, Pune 411000</dd></div><div><dt>Open</dt><dd>10 am to 8 pm, closed on Tuesdays</dd></div></dl>
+    <div class="asked"><h2>People often ask</h2>
+      <details><summary>Do I need to book?</summary><p>For a trim or threading, just walk in. For colour, facials and anything over an hour, book so nobody keeps you waiting.</p></details>
+      <details><summary>Will the rate change on the day?</summary><p>Only for colour, if your hair is very long or thick. We tell you before we mix anything.</p></details>
+      <details><summary>Can you come to my home?</summary><p>For weddings, yes, anywhere in Pune. For everything else, please come to us.</p></details>
+      <details><summary>What if I need to cancel?</summary><p>Send a message by the evening before. There’s no charge.</p></details>
+    </div>
+  </section>
+</main>
+<div class="bar" id="bar"><p id="sum" aria-live="polite"></p><a data-go="call">Call</a><a data-go="whatsapp">WhatsApp</a><a href="#book" class="go">Book</a></div>
+<footer>
+  <p>Aarsa is an invented salon. The rates, times and address are examples, and the phone number and email aren’t real. This demo website was designed and built by <a href="https://swarangik-21.github.io/studio/">Swarangi Kothawade</a>.</p>
+  <p>Photos from Pexels by Max Vakhtbovych, Portraits By PB, SKG Photography, Keith Lobo, cottonbro studio, AMA International Academy, BM Capture, Monstera Production, Fluffy Picturia, Tarapata Anna, Salim Da and Elina Fairytale. The people in the photos have no connection with this website.</p>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
