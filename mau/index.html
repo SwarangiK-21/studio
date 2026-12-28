@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mau, a bakery in Pune</title>
+<meta name="description" content="Cakes, pastries, puffs, breads and small treats, baked in Pune. A demo bakery website by Swarangi Kothawade.">
+<meta name="theme-color" content="#f4b9c7">
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="bar">
+  <a class="logo" href="#top"><span lang="mr">मऊ</span> Mau</a>
+  <nav aria-label="Main"><a href="#making">How it’s made</a><a href="#counter">The counter</a><a href="#cake">Order a cake</a><a href="#visit">Visit</a></nav>
+  <button type="button" class="boxbtn" id="open-box">Your box <b id="n-box">0</b></button>
+</header>
+<main>
+  <section class="open" id="top">
+    <canvas id="spin" tabindex="0" role="application" aria-label="A real mint green cake with pink cream and cherries. Drag or use the arrow keys to turn it."></canvas>
+    <div class="hello">
+      <h1>Go on, spin it</h1>
+      <p><span lang="mr">मऊ</span> means soft. We bake cakes, breads and puffs in Pune every morning.</p>
+      <div class="go"><a class="btn" href="#counter">See what’s baked</a><a class="btn line" href="#cake">Order a cake</a></div>
+    </div>
+  </section>
+
+  <section class="film" id="making" data-film="making" aria-label="How the cake is made">
+    <div class="pin"><canvas aria-hidden="true"></canvas><div class="words">
+      <div><h2>Cream goes on first</h2><p>One thin coat, right to the edge, so no crumbs show later.</p></div>
+      <div><h2>Then strawberries</h2><p>Sliced the same day and tucked under more cream.</p></div>
+      <div><h2>A border, by hand</h2><p>The baker holds still. The cake does the turning.</p></div>
+      <div><h2>One swirl at a time</h2><p>Scroll back up if you want to see it again.</p></div>
+    </div></div>
+  </section>
+
+  <section class="film dark" id="oven" data-film="oven" aria-label="From the oven">
+    <div class="pin"><canvas aria-hidden="true"></canvas><div class="words">
+      <div><h2>Roll it up</h2><p>Butter and dough, folded and rested overnight.</p></div>
+      <div><h2>Brush with butter</h2><p>This is what makes the top shine.</p></div>
+      <div><h2>Wait for the smell</h2><p>The first tray is out at seven.</p></div>
+    </div></div>
+  </section>
+
+  <section class="ice" id="ice">
+    <canvas aria-hidden="true"></canvas>
+    <div class="say"><h2>Your turn</h2><p id="ice-tip">Hold the button to ice the cupcake. Let go to stop.</p>
+      <button type="button" class="btn hold" id="hold"><i></i><span>Hold to ice</span></button></div>
+  </section>
+
+  <section class="counter" id="counter">
+    <div class="top"><h2>Fresh on the counter</h2><img id="donut" src="img/donut.webp" width="620" height="594" alt="" aria-hidden="true"></div>
+    <div class="kinds" id="kinds" role="group" aria-label="Show"></div>
+    <ul class="grid" id="grid"></ul>
+  </section>
+
+  <section class="cake" id="cake">
+    <div class="see"><img id="plain" src="img/cake.webp" width="1360" height="860" alt=""><canvas id="write" width="1360" height="860" role="img" aria-label="Your message piped on the cake"></canvas></div>
+    <form id="order">
+      <h2>Write on a cake</h2>
+      <label class="msg">Message on the cake<input id="c-msg" maxlength="28" autocomplete="off" value="Happy birthday Aai"></label>
+      <fieldset><legend>Cream colour</legend><div class="dots" id="c-cream"></div></fieldset>
+      <fieldset><legend>Size</legend><div class="opts" id="c-size"></div></fieldset>
+      <fieldset><legend>Flavour</legend><div class="opts" id="c-flav"></div></fieldset>
+      <div class="two"><label class="tick"><input type="checkbox" id="c-egg"> Make it eggless</label><label class="day">Ready on<input type="date" id="c-day"></label></div>
+      <div class="sum"><p id="c-sum" aria-live="polite"></p><button class="btn" type="submit">Add to your box</button></div>
+    </form>
+  </section>
+
+  <section class="visit" id="visit">
+    <h2>Come by, it smells good</h2>
+    <dl><div><dt>Shop</dt><dd>8 Bakery Lane, Pune 411000</dd></div><div><dt>Open</dt><dd>7 am to 9 pm, closed on Mondays</dd></div><div><dt>Call</dt><dd><a href="tel:+910000067890">00000 67890</a></dd></div><div><dt>Email</dt><dd><a href="mailto:hello@mau.example">hello@mau.example</a></dd></div></dl>
+  </section>
+</main>
+<footer>
+  <p>Mau is an invented bakery, made by <a href="https://swarangik-21.github.io/studio/">Swarangi Kothawade</a> to show what a bakery website can do. The prices, address and phone number are examples.</p>
+  <p>Film from Pexels by Los Muertos Crew, Felicity Tai and FU GUYI. Photos from Pexels by Quang Nguyen Vinh, Nishant Sharma, yunus alex, Диана Дунаева, Vija Rindo Pratama, Vitaliy Fursov, Ray Suarez, Ece Ebrar TOYCU, James Collington, Fabiola Ulate, Таня Товт, Nikita Krasnov, Suzy Hazelwood, Lara K., Electra Studio, AMANDA LIM, Ralf Ruppert and Pew Nguyen. The people in the film have no connection with this website.</p>
+</footer>
+
+<dialog id="box" aria-labelledby="box-h">
+  <div class="carton"><div class="lid" aria-hidden="true"><span lang="mr">मऊ</span></div><div class="tray" id="tray"></div></div>
+  <div class="list"><div class="head"><h2 id="box-h">Your box</h2><button type="button" id="shut">Close</button></div>
+    <ul id="lines"></ul><p class="total" id="total"></p>
+    <a class="btn" id="send" target="_blank" rel="noopener">Send on WhatsApp</a></div>
+</dialog>
+<p class="note" id="note" role="status"></p>
+<script type="module" src="main.js"></script>
+</body>
+</html>
