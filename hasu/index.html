@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hasu, a dental clinic in Pune</title>
+<meta name="description" content="Look inside a tooth, watch each treatment happen, and see what it costs. A demo dental clinic website by Swarangi Kothawade.">
+<meta name="theme-color" content="#0a2a2b"><link rel="icon" href="icon.svg"><link rel="stylesheet" href="main.css">
+<link rel="preload" href="tooth.bin" as="fetch" crossorigin>
+</head>
+<body>
+<header id="bar"><a class="logo" href="#top"><span lang="mr">हसू</span> Hasu</a>
+  <nav aria-label="Main"><a href="#closer">Look inside</a><a href="#care">Treatments</a><a href="#where">Where it hurts</a><a href="#visit">Visit</a></nav><a class="btn" href="#book">Book a visit</a></header>
+<main>
+  <div class="story" id="top">
+    <div class="sky" id="sky" aria-hidden="true"></div>
+    <div class="stage" id="stage"><canvas id="tooth" tabindex="0" role="application" aria-label="A 3D tooth. Drag or use the arrow keys to turn it."></canvas><div class="lens" id="lens" aria-hidden="true"></div><div id="tags" aria-hidden="true"><b data-t="1">Enamel</b><b data-t="2">Dentine</b><b data-t="3">Pulp</b></div><p class="wait" id="wait">Getting the tooth ready</p></div>
+    <section class="hello"><h1><span>Know before</span> <span>you open wide</span></h1><div class="go"><p>Look inside a tooth, watch each treatment happen, and see what it costs.</p><a class="btn" href="#care">See the treatments</a></div></section>
+    <section class="closer" id="closer"><div><h2>Hold it up to the light</h2><p><span class="fine">Move over the tooth</span><span class="coarse">Slide your finger over the tooth</span> to see what’s under the enamel.</p></div></section>
+    <section class="inside" id="inside" aria-label="Inside a tooth">
+      <div><h2>Enamel</h2><p>The hardest thing in your body. It has no feeling, and it can’t grow back.</p></div>
+      <div><h2>Dentine</h2><p>Softer and full of tiny tubes. When decay gets here, cold drinks start to hurt.</p></div>
+      <div><h2>Pulp</h2><p>The nerve and blood supply. Decay that reaches this far usually needs a root canal.</p></div>
+    </section>
+    <section class="care" id="care"><div class="panel">
+        <h2 id="care-name" aria-live="polite">Cleaning</h2><div class="about" id="about"></div>
+        <div class="run" id="run"><label for="step" id="step-say"></label><input type="range" id="step" min="0" max="1000" value="0"><button type="button" class="again" id="again">Play again</button></div>
+        <button type="button" class="btn dark" id="ask">Ask about this</button>
+      </div><div class="tabs" id="tabs" role="group" aria-label="Choose a treatment"></div></section>
+    <section class="grin" id="grin"><div><h2>Now, smile</h2><p>Hasu means smile in Marathi. Go on, light it up.</p><a class="btn" href="#book">Book a visit</a></div></section>
+  </div>
+
+  <section class="where" id="where">
+    <div class="say"><h2>Where does it hurt?</h2><p>Tap the tooth. This doesn’t guess what’s wrong, it just tells the dentist where to look first.</p></div>
+    <div class="jaws" role="group" aria-label="All 32 teeth"><div id="up"><img src="teeth/up.webp" width="1300" height="1300" alt="" loading="lazy"><p>Upper teeth<small>← your right, your left →</small></p></div><div id="low"><img src="teeth/low.webp" width="1300" height="1300" alt="" loading="lazy"><p>Lower teeth<small>← your right, your left →</small></p></div></div>
+    <div class="told"><p id="sore" aria-live="polite">No tooth marked yet.</p><div class="chips" id="feels" role="group" aria-label="What it feels like"></div>
+      <p class="now"><strong>Don’t wait for a booking</strong> if your face is swelling, or it’s hard to breathe or swallow. Go to a hospital now.</p></div>
+  </section>
+
+  <section class="book" id="book">
+    <h2>Pick a time</h2>
+    <form id="form"><fieldset><legend>Day</legend><div class="chips days" id="days"></div></fieldset><div id="hours"></div>
+      <label class="who">Your name<input id="who" autocomplete="name" maxlength="40"></label></form>
+    <div class="note" id="note"><h3>Your message</h3><p id="msg"></p><a class="btn" id="send" target="_blank" rel="noopener">Send on WhatsApp</a><small>Nothing is saved on this page. The clinic replies to confirm the time.</small></div>
+  </section>
+
+  <section class="visit" id="visit"><h2>Come as you are, even if it’s been years</h2>
+    <dl><div><dt>Clinic</dt><dd>12 Clinic Road, Pune 411000</dd></div><div><dt>Open</dt><dd>9:30 am to 8 pm, closed on Sundays</dd></div><div><dt>Call</dt><dd><a href="tel:+910000054321">00000 54321</a></dd></div><div><dt>First check-up</dt><dd>₹300, about 20 minutes</dd></div></dl></section>
+</main>
+<footer><p>Hasu is an invented clinic, made by <a href="https://swarangik-21.github.io/studio/">Swarangi Kothawade</a> to show what a dental website can do. The prices, times, address and phone number are examples.</p><p>The teeth are simplified models, and nothing here is medical advice. Please see a dentist about your own teeth.</p></footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
