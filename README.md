@@ -28,6 +28,7 @@ Pune, India
 | **Aarsa** | Salon | [Visit Aarsa →](https://swarangik-21.github.io/studio/aarsa/) |
 | **Mau** | Bakery | [Visit Mau →](https://swarangik-21.github.io/studio/mau/) |
 | **Hasu** | Dental clinic | [Visit Hasu →](https://swarangik-21.github.io/studio/hasu/) |
+| **Sohala** | Wedding invitation | [Visit Sohala →](https://swarangik-21.github.io/studio/sohala/) |
 | **Dvaya** | Housing society | [Visit Dvaya →](https://swarangik-21.github.io/studio/dvaya/) |
 
 <sub>These businesses are invented, to show what a website can do.</sub>
