@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dvaya Residences, Baner, Pune</title>
+<meta name="description" content="91 homes of two, three and four bedrooms in two wings around one pool. Turn the building, pull out a floor and walk through every home in 3D.">
+<meta name="theme-color" content="#1d2024">
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="site.css">
+<script>try { const f = JSON.parse(sessionStorage.getItem('frame')); sessionStorage.removeItem('frame'); if (f && Date.now() - f.t < 8000 && /^#[AB]-/.test(location.hash)) document.documentElement.style.setProperty('--frame', `url(${f.src})`), document.documentElement.classList.add('framed'), window.__hour = f.hour; } catch {} if (/^#([AB]-\d|explore|film|tour|wing|floor|place|inside)/.test(location.hash)) document.documentElement.classList.add('deep');</script>
+<link rel="preload" as="image" href="img/hero.webp" media="(min-aspect-ratio: 1/1)" fetchpriority="high"><link rel="preload" as="image" href="img/hero-m.webp" media="(max-aspect-ratio: 1/1)" fetchpriority="high">
+</head>
+<body>
+<a class="skip" href="#overview">Skip to the overview</a>
+<header class="top" id="topbar">
+  <a class="logo" href="#home" aria-label="Dvaya Residences, home"><span class="mark"></span><span><b>Dvaya</b><i>Residences</i></span></a>
+  <nav aria-label="Main"><a href="#overview">Overview</a><a href="#homes">Homes</a><a href="#views">Views</a><a href="#masterplan">Master plan</a><a href="#amenities">Amenities</a><a href="#contact">Contact</a></nav>
+  <a class="tel" href="tel:+915551201480">+91 55512 01480</a>
+  <button id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+<dialog id="menu" aria-label="All pages"><button class="x" data-close aria-label="Close menu">&times;</button><div class="menu"><nav aria-label="On this page"><a href="#home">Home</a><a href="#overview">Project overview</a><a href="#homes">Homes</a><a href="#views">Window views</a><a href="#masterplan">Master plan</a><a href="#amenities">Amenities</a><a href="#specs">Specifications</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav><nav aria-label="In 3D"><a href="#explore">The building in 3D</a><a href="#wing-a">Wing A</a><a href="#wing-b">Wing B</a><a href="#floor-a-8">Floor explorer</a><a href="#B-301">Apartment explorer</a><a href="#inside-club">Inside the clubhouse</a><a href="#inside-ground-a/gym">Gym and lobby</a><a href="#inside-b1">Basement parking</a><a href="home.html#B-301">3D walkthrough</a><a href="#film">Guided film</a><a href="plans.html">Floor plans</a></nav></div></dialog>
+
+<main>
+<section class="hero" id="home">
+  <picture class="poster"><source media="(max-aspect-ratio: 1/1)" srcset="img/hero-m.webp" width="900" height="1600"><img src="img/hero.webp" width="1920" height="1080" alt="The two wings of Dvaya Residences at dusk, with the lit pool between them" fetchpriority="high"></picture>
+  <div id="world"></div>
+  <div class="lede"><h1>Two wings around one pool</h1><p>Homes of two, three and four bedrooms in Baner, Pune.</p><p class="acts"><a class="btn main" href="#explore">Explore in 3D</a><a class="btn" href="#film">Watch the film</a></p></div>
+</section>
+
+<section class="over wrap" id="overview">
+  <div><h2>Dvaya means pair</h2><p>Wing A and Wing B stand 36 metres apart. Everything in between is garden, water and light, so every living room opens to the pool or to open sky.</p></div>
+  <dl><div><dt>Plot</dt><dd>3.59 acres</dd></div><div><dt>Homes</dt><dd>91</dd></div><div><dt>Height</dt><dd>Ground + 10 floors</dd></div><div><dt>Car bays</dt><dd>180</dd></div></dl>
+  <figure><img src="img/front.webp" srcset="img/s/front.webp 1000w, img/front.webp 1800w" sizes="(max-width: 700px) 320px, 100vw" width="1800" height="1000" loading="lazy" alt="Both wings in afternoon light, seen over the arrival garden"></figure>
+</section>
+
+<section class="homes" id="homes" aria-label="Homes">
+  <article class="home t3" id="bhk3"><figure><img src="img/3b-living.webp" srcset="img/s/3b-living.webp 1000w, img/3b-living.webp 1600w" sizes="(max-width: 700px) 320px, 100vw" width="1600" height="1000" loading="lazy" alt="3 BHK living room in sage green and pale oak with timber ceiling beams"></figure><div class="txt"><h2>3 BHK, Garden light</h2><p>Pale oak, sage walls, woven cane and terrazzo. Bright, easy rooms for family life.</p><dl><div><dt>Carpet area</dt><dd>1,778 sq ft</dd></div><div><dt>Balconies</dt><dd>148 sq ft</dd></div><div><dt>Homes</dt><dd>62</dd></div></dl><p class="acts"><a class="btn main" href="home.html#B-301">Walk inside</a><a class="btn" href="#floor-b-3">Find it on a floor</a></p></div><div class="pair"><img src="img/3b-kitchen.webp" srcset="img/s/3b-kitchen.webp 1000w, img/3b-kitchen.webp 1600w" sizes="(max-width: 700px) 320px, 100vw" width="1600" height="1000" loading="lazy" alt="Green shaker kitchen with terrazzo counter"><img src="img/3b-bath.webp" srcset="img/s/3b-bath.webp 1000w, img/3b-bath.webp 1600w" sizes="(max-width: 700px) 320px, 100vw" width="1600" height="1000" loading="lazy" alt="Bathroom with handmade green tiles and terrazzo floor"></div></article>
+  <article class="home t4" id="bhk4"><figure><img src="img/4b-living.webp" srcset="img/s/4b-living.webp 1000w, img/4b-living.webp 1600w" sizes="(max-width: 700px) 320px, 100vw" width="1600" height="1000" loading="lazy" alt="4 BHK living room with an ivory sofa, white marble floor and smoked ash wall"></figure><div class="txt"><h2>4 BHK, Ivory and ash</h2><p>White marble, ivory boucle, smoked ash and cognac leather. A family lounge and a formal table for eight.</p><dl><div><dt>Carpet area</dt><dd>2,422 sq ft</dd></div><div><dt>Balconies</dt><dd>260 sq ft</dd></div><div><dt>Homes</dt><dd>18</dd></div></dl><p class="acts"><a class="btn main" href="home.html#B-801">Walk inside</a><a class="btn" href="#floor-b-8">Find it on a floor</a></p></div><div class="pair"><img src="img/4b-master.webp" srcset="img/s/4b-master.webp 1000w, img/4b-master.webp 1600w" sizes="(max-width: 700px) 320px, 100vw" width="1600" height="1000" loading="lazy" alt="Bedroom with a wide linen headboard, ash frame and dome lamps"><img src="img/4b-dining.webp" srcset="img/s/4b-dining.webp 1000w, img/4b-dining.webp 1600w" sizes="(max-width: 700px) 320px, 100vw" width="1600" height="1000" loading="lazy" alt="Dining table for eight beside a glass-fronted library"></div></article>
+  <article class="home t2" id="bhk2"><figure><img src="img/2b-living.webp" srcset="img/s/2b-living.webp 1000w, img/2b-living.webp 1600w" sizes="(max-width: 700px) 320px, 100vw" width="1600" height="1000" loading="lazy" alt="2 BHK living room in cream and walnut facing the pool"></figure><div class="txt"><h2>2 BHK, Courtyard classic</h2><p>Cream linen, walnut and brass. Compact, calm, and always on the pool side.</p><dl><div><dt>Carpet area</dt><dd>1,271 sq ft</dd></div><div><dt>Balcony</dt><dd>93 sq ft</dd></div><div><dt>Homes</dt><dd>11</dd></div></dl><p class="acts"><a class="btn main" href="home.html#B-302">Walk inside</a><a class="btn" href="#floor-a-3">Find it on a floor</a></p></div></article>
+</section>
+
+<section class="views" id="views">
+  <div class="wrap"><h2>Stand at the balcony first</h2><p>Drag to look all the way round. North is north, and the hills are where they would be.</p></div>
+  <div class="pano" id="pano" tabindex="0" role="application" aria-label="View from the balcony. Drag, or use the left and right arrow keys, to turn."><div class="ring" id="pring" aria-hidden="true"></div><p class="say" id="psay" aria-live="polite"></p></div>
+  <div class="wrap pick" id="ppick"></div>
+</section>
+
+<section class="plan wrap" id="masterplan">
+  <div><h2>Master plan</h2><p id="mpText">Cars stay on the edge road and in the basements. The middle is for people.</p><p class="acts"><a class="btn main" id="mpGo" href="#explore">See it in 3D</a><a class="btn" href="plans.html">Open the drawings</a></p></div>
+  <div class="map"><img src="img/master.webp" srcset="img/s/master.webp 1000w, img/master.webp 1500w" sizes="(max-width: 700px) 320px, 100vw" width="1500" height="1288" loading="lazy" alt="Plan view of the plot from above, north to the right"><div id="spots"></div><span class="north">North</span></div>
+</section>
+
+<section class="amen" id="amenities">
+  <img id="amImg" src="img/pool.webp" srcset="img/s/pool.webp 1000w, img/pool.webp 1600w" sizes="(max-width: 700px) 320px, 100vw" width="1600" height="1000" loading="lazy" alt="The pool deck with loungers and a timber pergola">
+  <div class="wrap"><h2>Amenities</h2><div class="list" id="amList"></div><p id="amText">25 m lap pool with a timber pergola</p><a class="btn main" id="amGo" href="#place-pool">Fly there</a></div>
+</section>
+
+<section class="specs wrap" id="specs">
+  <h2>Specifications</h2>
+  <div class="tables">
+    <table><caption>Plot and building</caption><tbody><tr><th scope="row">Plot size</th><td>130 x 111.6 m, 14,508 sq m (3.59 acres)</td></tr><tr><th scope="row">Each wing</th><td>44.4 x 23.8 m, ground + 10 floors, 37.95 m to the roof</td></tr><tr><th scope="row">Between the wings</th><td>35.8 m</td></tr><tr><th scope="row">Homes per floor</th><td>Four or five</td></tr><tr><th scope="row">Floor to floor</th><td>3.3 m, finished ceiling at 2.85 m</td></tr><tr><th scope="row">Lifts</th><td>Passenger lifts for 13, and a stretcher-size service lift</td></tr><tr><th scope="row">Parking</th><td>180 bays on two basement levels, electric charging bays, 12 visitor bays</td></tr></tbody></table>
+    <table class="sizes"><caption>Home sizes, in square feet</caption><thead><tr><td></td><th scope="col">2 BHK</th><th scope="col">3 BHK</th><th scope="col">4 BHK</th></tr></thead><tbody><tr><th scope="row">Carpet area</th><td>1,271</td><td>1,778</td><td>2,422</td></tr><tr><th scope="row">Balconies</th><td>93</td><td>148</td><td>260</td></tr><tr><th scope="row">Built-up area</th><td>1,490</td><td>2,064</td><td>2,884</td></tr><tr><th scope="row">Bathrooms</th><td>2 + powder</td><td>4</td><td>5</td></tr><tr><th scope="row">Living room</th><td>16 x 21 ft</td><td>15 x 19 ft</td><td>19 x 21 ft</td></tr><tr><th scope="row">Master bedroom</th><td>11 x 15 ft</td><td>14 x 17 ft</td><td>14 x 17 ft</td></tr></tbody></table>
+  </div>
+</section>
+
+<section class="gal" id="gallery"><h2 class="wrap">Gallery</h2><div class="grid" id="gal"></div></section>
+<dialog id="box" aria-label="Picture"><button class="x" data-close aria-label="Close picture">&times;</button><img id="boxImg" alt=""><div class="step"><button id="prev">Previous</button><button id="next">Next</button></div></dialog>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div><h2>Come and see it</h2><address><b>Ananya Deshpande</b><span>Residences manager</span><a href="tel:+915551201480">+91 55512 01480</a><a href="mailto:ananya@dvaya.example">ananya@dvaya.example</a><span>14 Karvand Lane, off Balewadi Road,<br>Baner, Pune, Maharashtra</span><span>Every day, 10 am to 7 pm</span></address></div>
+    <form id="form"><label>Your name<input name="name" autocomplete="name" required></label><label>Phone or email<input name="reach" required></label><label>Home<select name="home"><option>3 BHK, Garden light</option><option>4 BHK, Ivory and ash</option><option>2 BHK, Courtyard classic</option></select></label><label>Message<textarea name="msg" rows="3"></textarea></label><button class="btn main">Ask for a visit</button><p id="sent" role="status"></p></form>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><a class="logo" href="#home"><span class="mark"></span><span><b>Dvaya</b><i>Residences</i></span></a><p>A project by Karvand Estates</p><nav aria-label="Footer"><a href="#explore">3D building</a><a href="home.html#B-301">3D walkthrough</a><a href="plans.html">Floor plans</a><a href="#contact">Contact</a></nav><p class="note">Concept demo. The society, the developer, the people and the contact details are invented, and the pictures are computer models. Areas come from concept plans that an architect and a structural engineer have not yet checked.</p></div></footer>
+
+<div class="ui" id="ui" hidden>
+  <div class="xtop"><a class="logo" href="#home" aria-label="Back to the site"><span class="mark"></span></a><nav class="crumbs" id="crumbs" aria-label="Where you are"></nav><div class="tools"><button id="fs">Full screen</button><a class="bt" href="#home">Close</a></div></div>
+  <aside class="side" id="side"><div class="seg" id="wings" role="group" aria-label="Wing"><a href="#explore">Both</a><a href="#wing-a">Wing A</a><a href="#wing-b">Wing B</a></div><div id="floorsBox" hidden><p>Choose a floor</p><div class="floors" id="floors"></div><button id="boom" aria-pressed="false">Open up the wing</button></div><nav class="spaces" id="spaces" aria-label="Shared spaces"><p>Shared spaces</p><a href="#inside-club">Clubhouse</a><a href="#inside-ground-a/gym">Gym</a><a href="#inside-ground-a">Lobby A</a><a href="#inside-ground-b">Lobby B</a><a href="#inside-b1">Basement 1</a><a href="#inside-b2">Basement 2</a></nav><p class="how" id="how">Tap any home on the building.</p></aside>
+  <section class="card" id="card" aria-live="polite" hidden></section>
+  <div class="dial" id="dial" role="group" aria-label="Look from a side"><button data-s="north">N</button><button data-s="east">E</button><button data-s="south">S</button><button data-s="west">W</button><button id="spin" aria-pressed="false">360&deg;</button></div>
+  <div class="dock"><div class="cams" id="cams"><button data-v="aerial">Aerial</button><button data-v="top">Top</button><button data-v="entrance">Entrance</button><button data-v="court">Pool</button><button data-v="balcony">Balconies</button><button id="places" aria-pressed="false">Amenities</button><a class="cam" href="#film">Guided film</a></div><label class="sun"><span id="clock"></span><input id="sun" type="range" min="6" max="21" step="0.05" aria-label="Time of day"></label><button id="day" aria-pressed="false">Play the day</button></div>
+  <div class="wait" id="wait" role="status"><p id="step">Opening the model</p><div class="bar"><i id="fill"></i></div></div>
+</div>
+<div id="tip" hidden></div>
+<noscript><p class="note">The 3D model needs JavaScript. Everything else on this page works without it.</p></noscript>
+<script type="module" src="site.js"></script>
+</body>
+</html>

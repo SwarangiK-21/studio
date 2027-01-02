@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Inside a home, Dvaya Residences</title>
+<meta name="description" content="Walk through furnished 2, 3 and 4 BHK homes in real-time 3D. Open wardrobes, drawers and kitchen cabinets.">
+<script>try { const f = JSON.parse(sessionStorage.getItem('frame')); sessionStorage.removeItem('frame'); if (f && Date.now() - f.t < 8000) document.documentElement.style.setProperty('--frame', `url(${f.src})`), document.documentElement.classList.add('framed'), window.__hour = f.hour; } catch {}</script>
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="home.css">
+</head>
+<body>
+<div id="view"></div>
+<header>
+  <div class="id"><nav class="crumbs" id="crumbs" aria-label="Where you are"></nav><h1 id="title">Home</h1><p id="room" aria-live="polite"></p></div>
+  <nav aria-label="Pages"><button id="play">Play the film</button><a id="outside" href="index.html#explore">See it from outside</a><a href="plans.html">Plans</a></nav>
+</header>
+<aside class="map" aria-label="Plan of the home"><div id="map"></div><p class="face"><span class="needle" id="needle" aria-hidden="true"></span><span id="facing"></span></p></aside>
+<section class="card" id="card" hidden aria-live="polite"><button id="close" aria-label="Close">&times;</button><h2 id="cname"></h2><p id="cinfo"></p><p id="csize"></p></section>
+<div class="dock" id="dock" hidden>
+  <div class="tabs"><div class="set" role="group" aria-label="Go to"><button id="tRooms" aria-pressed="true">Rooms</button><button id="tViews" aria-pressed="false">Window views</button></div><div class="rooms" id="rooms" role="group" aria-label="Rooms"></div><div class="rooms" id="looks" role="group" aria-label="Window views" hidden></div></div>
+  <div class="row">
+    <div class="set" role="group" aria-label="View"><button id="mWalk" aria-pressed="true">Walk</button><button id="mDoll" aria-pressed="false">Whole home</button><button id="spin" aria-pressed="false">Look around 360&deg;</button></div>
+    <label class="sun" for="sun"><span id="clock"></span><input id="sun" type="range" min="6" max="21" step="0.25" value="11" aria-label="Time of day"></label>
+    <div class="set"><button id="light" aria-pressed="true">Room lights</button><button id="open" aria-pressed="false">Open everything</button></div>
+    <div class="set" id="types" role="group" aria-label="Home type"></div>
+  </div>
+</div>
+<div class="pad" id="pad" aria-hidden="true"><i></i></div>
+<div class="load" id="load" role="status"><p id="step">Loading</p><div class="bar"><i id="fill"></i></div></div>
+<script type="module" src="home.js"></script>
+</body>
+</html>

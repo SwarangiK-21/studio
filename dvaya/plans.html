@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dvaya Residences: floor plans</title>
+<meta name="description" content="Clickable concept plans of a two-wing residential society: site, basements, every floor and every home.">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#stage">Skip to the drawing</a>
+<div class="app">
+  <nav class="tower" id="tower" aria-label="Choose a floor"></nav>
+  <main>
+    <header class="bar">
+      <button class="only-small btn" id="openTower" aria-expanded="false" aria-controls="tower">Floors</button>
+      <a class="btn home" href="index.html">Dvaya</a>
+      <div class="title"><div class="crumbs" id="crumbs"></div><h1 id="title"></h1></div>
+      <div class="modes" role="group" aria-label="View"><button id="mPlan" aria-pressed="true">Drawing</button><button id="m3d" aria-pressed="false">3D model</button></div>
+    </header>
+    <div class="stage" id="stage" tabindex="-1">
+      <div class="svg" id="svg"></div><div class="three" id="three" hidden></div>
+      <div class="layers" id="layers" role="group" aria-label="Show on the drawing"></div>
+      <div class="zoom" role="group" aria-label="Zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">&minus;</button><button id="zfit">Fit</button><button id="full">Full screen</button></div>
+      <p class="hint" id="hint"></p>
+    </div>
+  </main>
+  <aside class="panel" id="panel" aria-label="Details"></aside>
+</div>
+<div class="tip" id="tip" role="status" hidden></div>
+<dialog id="sheet"><div id="sheetBody"></div><button class="btn" id="sheetClose">Close</button></dialog>
+<noscript>These plans need JavaScript.</noscript>
+<script type="module" src="main.js"></script>
+</body>
+</html>
